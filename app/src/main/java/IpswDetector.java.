@@ -1,4 +1,4 @@
-package com.example.retrodroid;
+package com.marwan.retrodroid;
 
 import android.content.Context;
 import android.net.Uri;
