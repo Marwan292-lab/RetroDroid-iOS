@@ -1,0 +1,7 @@
+No Android Studio needed on your PC.
+1. Create a NEW GitHub repository, e.g. RetroDroid-iOS.
+2. Upload the contents of this ZIP to repository root (including hidden .github/workflows/android-apk.yml).
+3. Open Actions > Build RetroDroid APK > Run workflow.
+4. Open completed workflow run > Artifacts > RetroDroid-iOS-debug-apk.
+5. Download artifact ZIP, extract APK, install on Android.
+If build fails, inspect Actions log. This workflow is untested and the app does not run iOS.
